@@ -1,0 +1,16 @@
+João da Silva
+joao.silva@email.com | (11) 98765-4321 | São Paulo, SP
+
+Formação:
+
+* Bacharelado em Ciência da Computação, USP (2018-2021)
+
+* MBA em Data Science, FGV (2022-2023)
+
+Experiência:
+
+* Cientista de Dados Sênior na Nubank (2021-atual): liderou time de 4 pessoas, reduziu fraude em 30%
+
+* Analista de Dados na Itaú (2019-2021): criou dashboards em Power BI
+
+Habilidades: Python, SQL, PyTorch, AWS

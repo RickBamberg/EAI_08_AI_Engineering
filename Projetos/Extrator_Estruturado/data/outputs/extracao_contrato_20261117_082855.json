@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "schema": "contrato",
+    "fonte": "instructor",
+    "tentativas": 1,
+    "duracao_s": 1.64,
+    "timestamp": "20261117_082855",
+    "ok": true,
+    "erro": null
+  },
+  "dados": {
+    "contratante": "Empresa ABC Ltda.",
+    "cnpj_contratante": "12.345.678/0001-90",
+    "contratada": "Consultoria XYZ S.A.",
+    "cnpj_contratada": "98.765.432/0001-10",
+    "objeto": "Prestação de serviços de consultoria em transformação digital.",
+    "valor": 150000.0,
+    "prazo_dias": 90,
+    "clausulas": [
+      "Confidencialidade: as partes se comprometem a manter sigilo sobre informações trocadas.",
+      "Rescisão: qualquer parte pode rescindir com aviso prévio de 30 dias.",
+      "Foro: fica eleito o foro da comarca de São Paulo/SP."
+    ],
+    "data_assinatura": "15/10/2026"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "schema": "nota_fiscal",
+    "fonte": "instructor",
+    "tentativas": 1,
+    "duracao_s": 1.6,
+    "timestamp": "20261117_082857",
+    "ok": true,
+    "erro": null
+  },
+  "dados": {
+    "numero": "000123",
+    "emitente": "Tech Store Ltda.",
+    "cnpj_emitente": "11.222.333/0001-44",
+    "destinatario": "Maria Souza",
+    "itens": [
+      {
+        "descricao": "Notebook Dell XPS 15",
+        "quantidade": 1,
+        "valor_unitario": 8500.0,
+        "subtotal": 8500.0
+      },
+      {
+        "descricao": "Mouse Logitech MX Master 3",
+        "quantidade": 2,
+        "valor_unitario": 450.0,
+        "subtotal": 900.0
+      },
+      {
+        "descricao": "Teclado Mecânico Keychron K8",
+        "quantidade": 1,
+        "valor_unitario": 650.0,
+        "subtotal": 650.0
+      }
+    ],
+    "subtotal": 10050.0,
+    "icms": 1809.0,
+    "total": 11859.0,
+    "data_emissao": "10/11/2026"
+  }
+}

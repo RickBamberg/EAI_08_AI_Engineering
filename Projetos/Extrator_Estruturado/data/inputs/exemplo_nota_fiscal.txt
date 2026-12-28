@@ -1,0 +1,19 @@
+NOTA FISCAL ELETRÔNICA - NFe 000123
+
+Emitente: Tech Store Ltda.
+CNPJ: 11.222.333/0001-44
+Endereço: Rua das Flores, 123 - São Paulo/SP
+
+Destinatário: Maria Souza
+CPF: 123.456.789-00
+
+Itens:
+
+1. Notebook Dell XPS 15 - Qtd: 1 - Valor unit: R 8.500,00 − Subtotal: R 8.500,00
+2. Mouse Logitech MX Master 3 - Qtd: 2 - Valor unit: R 450,00  − Subtotal: R 900,00
+3. Teclado Mecânico Keychron K8 - Qtd: 1 - Valor unit: R 650,00−Subtotal: R 650,00
+
+Subtotal: R 10.050,00 ICMS(18 1.809,00
+Total: R$ 11.859,00
+
+Data de emissão: 10/11/2026

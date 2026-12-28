@@ -1,0 +1,6 @@
+openai>=1.40
+instructor>=1.4
+pydantic>=2.7
+json-repair>=0.20
+python-dotenv>=1.0
+streamlit>=1.35
