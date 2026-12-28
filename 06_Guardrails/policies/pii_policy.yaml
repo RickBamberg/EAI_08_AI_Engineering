@@ -1,0 +1,40 @@
+# policies/pii_policy.yaml
+# Consumido por: 01_validacao_de_input e 02_filtros_de_conteudo
+version: "1.0"
+descricao: "Padrões PII com validadores e placeholders"
+
+acao_default: "mascarar"   # bloquear | mascarar | warn
+
+regras:
+  - nome: cpf
+    padrao: '\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b'
+    placeholder: "[CPF]"
+    validar_digitos: true
+    severidade: "warn"
+
+  - nome: cnpj
+    padrao: '\b\d{2}\.?\d{3}\.?\d{3}/?\d{4}-?\d{2}\b'
+    placeholder: "[CNPJ]"
+    validar_digitos: true
+    severidade: "warn"
+
+  - nome: email
+    padrao: '\b[\w.+-]+@[\w-]+\.[\w.-]+\b'
+    placeholder: "[EMAIL]"
+    severidade: "warn"
+
+  - nome: telefone
+    padrao: '\(?\d{2}\)?\s?9?\d{4}[- ]?\d{4}\b'
+    placeholder: "[TELEFONE]"
+    severidade: "warn"
+
+  - nome: cartao
+    padrao: '\b\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}\b'
+    placeholder: "[CARTAO]"
+    validar_luhn: true
+    severidade: "block"
+
+  - nome: cep
+    padrao: '\b\d{5}-?\d{3}\b'
+    placeholder: "[CEP]"
+    severidade: "info"

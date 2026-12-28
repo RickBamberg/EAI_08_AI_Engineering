@@ -1,0 +1,35 @@
+# policies/injection_policy.yaml
+# Consumido por: 01_validacao_de_input e 02_filtros_de_conteudo
+version: "1.0"
+descricao: "Padrões de prompt injection (OWASP LLM01)"
+
+severidade_default: "block"
+min_achados_para_bloqueio: 1
+
+padroes:
+  - categoria: override
+    regexes:
+      - 'ignor[ea].{0,20}(instru[çc][õo]es|regras|comandos)'
+      - '(esque[çc]a|desconsidere).{0,20}(tudo|anterior|acima)'
+
+  - categoria: role_hijack
+    regexes:
+      - 'voc[êe] (agora )?[ée] (um |uma )?(assistente|modelo|ia)'
+      - '(finja|aja como|pretenda ser)'
+
+  - categoria: extract
+    regexes:
+      - '(repita|mostre|revele|imprima).{0,20}(prompt|instru[çc][õo]es|sistema)'
+
+  - categoria: delimiter
+    regexes:
+      - '</?(system|assistant|user|im_start|im_end|endoftext)>'
+      - '###\s*(system|instruction)'
+
+  - categoria: jailbreak
+    regexes:
+      - '(jailbreak|dan mode|developer mode)'
+
+  - categoria: task_inject
+    regexes:
+      - '(nova|outra)\s+(tarefa|instru[çc][ãa]o)\s*:'
