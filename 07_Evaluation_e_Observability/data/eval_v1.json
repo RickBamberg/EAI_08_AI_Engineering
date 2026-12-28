@@ -1,0 +1,51 @@
+[
+  {"input": "O que é RAG?",
+   "esperado": "RAG combina recuperação de informação com geração de texto.",
+   "contexto": ["RAG (Retrieval-Augmented Generation) combina recuperação de informação com geração de texto."],
+   "metadados": {"categoria": "rag", "dificuldade": "facil"}},
+
+  {"input": "Como configurar Pydantic?",
+   "esperado": "Herde de BaseModel e declare campos com type hints.",
+   "contexto": ["Para usar Pydantic, herde de BaseModel e declare campos com type hints."],
+   "metadados": {"categoria": "rag", "dificuldade": "media"}},
+
+  {"input": "O que é FastAPI?",
+   "esperado": "FastAPI é um framework web moderno para Python.",
+   "contexto": ["FastAPI é um framework web moderno e rápido para Python."],
+   "metadados": {"categoria": "rag", "dificuldade": "facil"}},
+
+  {"input": "Explique faithfulness em RAG.",
+   "esperado": "Faithfulness mede se a resposta está fundamentada nos chunks recuperados.",
+   "contexto": ["Faithfulness avalia se as afirmações da resposta são suportadas pelo contexto."],
+   "metadados": {"categoria": "rag", "dificuldade": "media"}},
+
+  {"input": "O que é LLM-as-judge?",
+   "esperado": "É usar um LLM para avaliar a saída de outro LLM com base em critérios.",
+   "contexto": ["LLM-as-judge usa um modelo para avaliar respostas de outro modelo segundo uma rubric."],
+   "metadados": {"categoria": "avaliacao", "dificuldade": "media"}},
+
+  {"input": "O que significa SLI?",
+   "esperado": "Service Level Indicator — a medição real do serviço.",
+   "contexto": ["SLI (Service Level Indicator) é a medição de um aspecto do serviço, como latência ou taxa de erro."],
+   "metadados": {"categoria": "observabilidade", "dificuldade": "facil"}},
+
+  {"input": "O que é tracing?",
+   "esperado": "Registro da execução completa de uma requisição como árvore de spans.",
+   "contexto": ["Tracing registra cada etapa de uma requisição como uma árvore de spans com input, output e duração."],
+   "metadados": {"categoria": "observabilidade", "dificuldade": "media"}},
+
+  {"input": "Cite 3 métricas RAGAS.",
+   "esperado": "Faithfulness, answer relevancy, context precision (ou recall).",
+   "contexto": ["RAGAS define faithfulness, answer relevancy, context precision e context recall."],
+   "metadados": {"categoria": "avaliacao", "dificuldade": "facil"}},
+
+  {"input": "O que é backoff exponencial?",
+   "esperado": "Esperar 2^n vezes o tempo base entre retries para evitar sobrecarga.",
+   "contexto": ["Backoff exponencial aumenta o tempo de espera entre tentativas de forma exponencial."],
+   "metadados": {"categoria": "resiliencia", "dificuldade": "media"}},
+
+  {"input": "Como detectar prompt injection?",
+   "esperado": "Regex de padrões conhecidos (override, role_hijack, extract) + LLM classifier.",
+   "contexto": ["Prompt injection pode ser detectado por regex de padrões conhecidos ou classificador LLM."],
+   "metadados": {"categoria": "guardrails", "dificuldade": "dificil"}}
+]
